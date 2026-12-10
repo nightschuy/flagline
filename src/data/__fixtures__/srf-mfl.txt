@@ -1,0 +1,186 @@
+
+000
+FZUS52 KMFL 100826
+SRFMFL
+
+Surf Zone Forecast
+National Weather Service Miami FL
+326 AM EST Thu Dec 10 2026
+
+FLZ168-102200-
+Coastal Palm Beach-
+Including the beaches of Palm Beach
+326 AM EST Thu Dec 10 2026
+
+.TODAY...
+Rip Current Risk*...........Moderate.
+Surf Height.................2 to 3 feet.
+Thunderstorm Potential**....None.
+Waterspout Risk**...........None.
+UV Index**..................High.
+Water Temperature...........Around 80.
+Weather.....................Sunny.
+High Temperature............In the mid 80s.
+Winds.......................Southwest winds around 10 mph.
+Tides...
+   Lake Worth Pier..........High at 08:40 AM EST.
+                            Low at 02:51 PM EST.
+Sunrise.....................6:57 AM.
+Sunset......................5:28 PM.
+
+.FRIDAY...
+Rip Current Risk*...........Low.
+Surf Height.................1 to 2 feet.
+Thunderstorm Potential**....None.
+Waterspout Risk**...........None.
+Weather.....................Sunny.
+High Temperature............In the upper 60s.
+Winds.......................Northwest winds 10 to 15 mph.
+Tides...
+   Lake Worth Pier..........High at 09:18 AM EST.
+                            Low at 03:29 PM EST.
+Sunrise.....................6:58 AM.
+Sunset......................5:28 PM.
+
+&&
+
+Rip Current Risk Category
+* Low Risk - The risk for rip currents is low, however,
+life-threatening rip currents often occur in the vicinity of groins,
+jetties, reefs, and piers.
+* Moderate Risk - Life-threatening rip currents are possible in the
+surf zone.
+* High Risk - Life-threatening rip currents are likely in the surf
+zone.
+
+** For thunderstorm, waterspout, and UV definitions see:
+https://www.weather.gov/beach/mfl
+
+$$
+
+FLZ172-102200-
+Coastal Broward-
+Including the beaches of Fort Lauderdale
+326 AM EST Thu Dec 10 2026
+
+.TODAY...
+Rip Current Risk*...........Moderate.
+Surf Height.................1 foot or less.
+Thunderstorm Potential**....None.
+Waterspout Risk**...........None.
+UV Index**..................High.
+Water Temperature...........In the lower 80s.
+Weather.....................Sunny. A slight chance of showers.
+High Temperature............In the mid 80s.
+Winds.......................Southwest winds 10 to 15 mph.
+Tides...
+   Miami Harbor Entrance....High at 09:16 AM EST.
+                            Low at 02:59 PM EST.
+Sunrise.....................6:56 AM.
+Sunset......................5:30 PM.
+
+.FRIDAY...
+Rip Current Risk*...........Low.
+Surf Height.................1 to 2 feet.
+Thunderstorm Potential**....None.
+Waterspout Risk**...........None.
+Weather.....................Sunny.
+High Temperature............Around 70.
+Winds.......................North winds around 15 mph.
+Tides...
+   Miami Harbor Entrance....High at 09:54 AM EST.
+                            Low at 03:38 PM EST.
+Sunrise.....................6:57 AM.
+Sunset......................5:30 PM.
+
+&&
+
+Rip Current Risk Category
+* Low Risk - The risk for rip currents is low, however,
+life-threatening rip currents often occur in the vicinity of groins,
+jetties, reefs, and piers.
+* Moderate Risk - Life-threatening rip currents are possible in the
+surf zone.
+* High Risk - Life-threatening rip currents are likely in the surf
+zone.
+
+** For thunderstorm, waterspout, and UV definitions see:
+https://www.weather.gov/beach/mfl
+
+$$
+
+FLZ173-102200-
+Coastal Miami-Dade-
+Including the beaches of Miami
+326 AM EST Thu Dec 10 2026
+
+.TODAY...
+Rip Current Risk*...........Moderate.
+Surf Height.................1 foot or less.
+Thunderstorm Potential**....None.
+Waterspout Risk**...........None.
+UV Index**..................High.
+Water Temperature...........In the lower 80s.
+Weather.....................Sunny. A slight chance of showers.
+High Temperature............In the mid 80s.
+Winds.......................Southwest winds 10 to 15 mph.
+Tides...
+   Miami Harbor Entrance....High at 09:16 AM EST.
+                            Low at 02:59 PM EST.
+Sunrise.....................6:56 AM.
+Sunset......................5:30 PM.
+
+.FRIDAY...
+Rip Current Risk*...........Low.
+Surf Height.................1 to 2 feet.
+Thunderstorm Potential**....None.
+Waterspout Risk**...........None.
+Weather.....................Sunny.
+High Temperature............Around 70.
+Winds.......................North winds around 15 mph.
+Tides...
+   Miami Harbor Entrance....High at 09:54 AM EST.
+                            Low at 03:38 PM EST.
+Sunrise.....................6:57 AM.
+Sunset......................5:30 PM.
+
+&&
+
+Rip Current Risk Category
+* Low Risk - The risk for rip currents is low, however,
+life-threatening rip currents often occur in the vicinity of groins,
+jetties, reefs, and piers.
+* Moderate Risk - Life-threatening rip currents are possible in the
+surf zone.
+* High Risk - Life-threatening rip currents are likely in the surf
+zone.
+
+** For thunderstorm, waterspout, and UV definitions see:
+https://www.weather.gov/beach/mfl
+
+$$
+
+FLZ069-102200-
+Coastal Collier-
+Including the beaches of Naples and Marco Island
+326 AM EST Thu Dec 10 2026
+
+.TODAY...
+Rip Current Risk*...........Moderate.
+Surf Height.................1 to 2 feet.
+Thunderstorm Potential**....None.
+Waterspout Risk**...........None.
+UV Index**..................High.
+Weather.....................Sunny until 5 PM, then partly sunny. A
+                            slight chance of showers.
+High Temperature............In the lower 80s.
+Winds.......................Southwest winds 10 to 15 mph.
+
+.FRIDAY...
+Rip Current Risk*...........High.
+Surf Height.................2 to 3 feet.
+Weather.....................Sunny.
+
+&&
+
+$$
